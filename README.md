@@ -43,6 +43,7 @@ I'm a **Product Builder + Manager** — I take products from idea to launch: sha
   },
   "code": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS"],
   "design": ["Photoshop", "Illustrator", "After Effects", "Premiere Pro", "Lightroom", "Figma"],
+  "product": ["Product Strategy", "Roadmapping", "PRDs & User Stories", "User Research", "Prioritisation", "Metrics & Analytics", "Go-to-Market"],
   "claude": ["Claude Code", "Prompt Engineering", "AI Agents", "MCP Servers", "Claude Skills", "Workflow Automation"],
   "hobbies": ["Coding", "Designing", "Surfing"]
 }
