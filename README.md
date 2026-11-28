@@ -6,7 +6,7 @@
 
 <code><h3 align="center">I’m currently learning to Code</h3></code>
 
-<p align="center"><code><a href="https://github.com/Redop1189/"> <img src="https://img.shields.io/badge/Name-Redop1189%20-orange" alt="My Name"/></a></code> <code><img src="https://img.shields.io/badge/Based%20in-Nashik%2C%20India-blue" alt="Based in Nashik, India"/></code> <code><img src="https://img.shields.io/badge/Role-Product%20Builder%20%2B%20Manager-black" alt="Product Builder + Manager"/></code></p>
+<p align="center"><code><a href="https://github.com/Redop1189/"> <img src="https://img.shields.io/badge/Name-Redop1189%20-orange" alt="My Name"/></a></code> <code><img src="https://img.shields.io/badge/Based%20in-Bengaluru%2C%20Karnataka-blue" alt="Based in Bengaluru, Karnataka"/></code> <code><img src="https://img.shields.io/badge/Role-Product%20Builder%20%2B%20Manager-black" alt="Product Builder + Manager"/></code></p>
 
 <!-- <a href="https://github.com/Redop1189/"> <img src="https://img.shields.io/github/followers/Redop1189?style=social" alt="Followers"/></a> -->
 
@@ -24,7 +24,7 @@ I'm a **Product Builder + Manager** — I take products from idea to launch: sha
 - ⚛️ Currently building with **React, Next.js and Tailwind CSS**
 - 🤖 Exploring automation and AI-powered tools for everyday workflows
 - 📦 Running my own [CDN](https://www.jsdelivr.com/package/gh/Redop1189/cdn) and a [favourite fonts](https://github.com/Redop1189/favorite-fonts) collection
-- 📍 Based in Nashik, India
+- 📍 Based in Bengaluru, Karnataka
 - 💬 Ask me about product thinking, UI design, front-end, or anything creative
 
 ```python
@@ -33,6 +33,8 @@ I'm a **Product Builder + Manager** — I take products from idea to launch: sha
   "firstname": "Prathamesh",
   "lastname": "Pawar",
   "role": "Product Builder + Manager",
+  "location": "Bengaluru, Karnataka",
+  "latestProduct": "TMA Marketplace MCP Server",
   "address": {
     "street": "Hacker",
     "city": "Night",
@@ -41,6 +43,7 @@ I'm a **Product Builder + Manager** — I take products from idea to launch: sha
   },
   "code": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS"],
   "design": ["Photoshop", "Illustrator", "After Effects", "Premiere Pro", "Lightroom", "Figma"],
+  "claude": ["Claude Code", "Prompt Engineering", "AI Agents", "MCP Servers", "Claude Skills", "Workflow Automation"],
   "hobbies": ["Coding", "Designing", "Surfing"]
 }
 ```
@@ -52,7 +55,7 @@ I'm a **Product Builder + Manager** — I take products from idea to launch: sha
 
 ### 📊 Activity
 
-<p align="center"> <a href="#"> <img src="https://metrics.lecoq.io/Redop1189?template=classic&base.header=0&base.activity=0&base.community=0&base.repositories=0&base.metadata=0&isocalendar=1&languages=1&isocalendar.duration=half-year&languages.limit=8&languages.colors=github&languages.threshold=0%25&config.timezone=Asia%2FCalcutta"> </a> </p>
+<p align="center"> <a href="https://github.com/Redop1189?tab=repositories"> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Redop1189&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Most used languages"/></a> <a href="https://github.com/Redop1189"> <img height="170" src="https://streak-stats.demolab.com/?user=Redop1189&theme=transparent&hide_border=true" alt="GitHub streak stats"/></a> </p>
 
 ### 🧰 Tools I use
 
